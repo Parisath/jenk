@@ -1,3 +1,3 @@
-def sub() {
+def call() {
   echo "chettans is fine"
 }
