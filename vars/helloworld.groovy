@@ -1,3 +1,3 @@
 def add() {
-  print("hello world sai")
+  echo "hello world sai"
 }
