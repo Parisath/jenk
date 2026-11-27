@@ -1,2 +1,3 @@
-def add():
-print("hello world")
+def add(){
+  print("hello world"
+}
